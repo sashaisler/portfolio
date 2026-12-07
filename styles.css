@@ -184,3 +184,5 @@ body { background-color:#f3f4ef; background-image:linear-gradient(rgba(38,61,57,
  .hero-lede { max-width:43rem; }
 }
 .project-tags span:not(:last-child)::after { content:'·'; margin-left:.65rem; color:var(--muted); }
+.project-disclosure > summary { transition:background-color .18s ease; }
+.project-disclosure > summary:hover { background-color:rgba(38, 61, 57, .07); }
