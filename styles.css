@@ -112,3 +112,34 @@ a:focus-visible, button:focus-visible { outline:3px solid var(--accent); outline
 .project-expanded .project-media-card { margin:1.5rem auto; }
 .project-expanded .project-details { grid-template-columns:1fr; gap:1.5rem; padding-top:1.5rem; }
 .project-detail h3 { margin:0; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:var(--accent); }
+
+/* Compact spacing and scale throughout the single-page portfolio. */
+.header-container { min-height:76px; }
+.hero-card { grid-template-columns:minmax(0, 1fr) minmax(220px, .48fr); gap:clamp(3rem, 7vw, 6rem); padding:clamp(3rem, 5vw, 5rem) 0 3.5rem; }
+.hero-title { font-size:clamp(3.6rem, 6vw, 5.7rem); }
+.current-role { margin-top:1.1rem; }
+.hero-lede { margin-top:1.4rem; font-size:.98rem; line-height:1.7; }
+.hero-actions { margin-top:1.4rem; }
+.button-link, .project-link { min-height:42px; padding:.55rem 1rem; }
+.skills-heading { margin:2rem 0 .7rem; }
+.skill-list { gap:.35rem .8rem; }
+.skill-list li:not(:last-child)::after { margin-left:.8rem; }
+.portrait-panel { width:100%; max-width:330px; justify-self:end; }
+.page-intro { padding:3rem 0 2rem; }
+.page-title { font-size:clamp(3.2rem, 5vw, 4.7rem); }
+.page-lede { margin-top:1rem; }
+.project-grid { gap:2.5rem 1.5rem; padding:2rem 0 4rem; }
+.project-card-body { padding-top:1rem; }
+.project-card p { margin:.5rem 0 .8rem; }
+.project-toggle { margin-top:.8rem; padding:.6rem 0; }
+.project-expanded .project-media-card { margin:1rem auto; }
+.project-expanded .project-details { gap:1rem; padding-top:1rem; }
+@media (max-width:760px) {
+ .header-container { min-height:64px; }
+ .hero-card { padding:2.5rem 0 3rem; gap:2rem; }
+ .hero-title { font-size:clamp(3rem, 10vw, 4.5rem); }
+ .hero-lede { font-size:.95rem; }
+ .portrait-panel { width:min(100%, 280px); }
+ .page-intro { padding:2.5rem 0 1.5rem; }
+ .project-grid { gap:2rem; }
+}
