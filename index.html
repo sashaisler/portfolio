@@ -4,20 +4,20 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sasha Isler | Software &amp; Embedded Systems</title>
-    <meta name="description" content="Portfolio for Sasha Isler, a Columbia University Computer Engineering student focused on software engineering and embedded systems.">
+    <meta name="description" content="Portfolio for Sasha Isler, a firmware developer at IBM with a background in computer engineering and embedded systems.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link rel="stylesheet" href="styles.css?v=32">
+    <link rel="stylesheet" href="styles.css?v=34">
     <script src="scripts.js?v=3" defer></script>
 </head>
 <body>
     <header class="site-header">
         <div class="header-container">
-            <a href="index.html" class="brand">Sasha Isler</a>
+            <a href="#about" class="brand">Sasha Isler</a>
             <div class="header-right">
                 <nav class="site-nav" id="site-nav">
-                    <a href="index.html" class="nav-link" aria-current="page">About</a>
-                    <a href="projects.html" class="nav-link">Projects</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#projects" class="nav-link">Projects</a>
                 </nav>
                 <button class="menu" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Toggle navigation">
                     <span class="bar"></span>
@@ -29,9 +29,11 @@
     </header>
 
     <main class="page-shell">
-        <section class="hero-card">
+        <section class="hero-card" id="about">
             <div class="hero-copy">
-                <h1 class="hero-title">Sasha Isler</h1>
+                <p class="eyebrow">Firmware · Systems · Hardware</p>
+                <h1 class="hero-title">Sasha Isler<span class="title-period">.</span></h1>
+                <p class="current-role"><span class="role-dot" aria-hidden="true"></span> Firmware developer at IBM</p>
                 <p class="hero-lede bio-paragraph">
                     I’m Sasha Isler, a computer engineering student at Columbia University with interests in systems,
                     embedded computing, and networking. My work has included cloud-scale automation at AWS, wireless and
@@ -44,6 +46,7 @@
                     <a href="https://www.linkedin.com/in/sasha-isler-144282258/" class="button-link secondary" target="_blank" rel="noreferrer">LinkedIn</a>
                     <a href="mailto:sashaisler@gmail.com" class="button-link secondary">Email</a>
                 </div>
+                <div class="skills-heading">Tools &amp; technologies</div>
                 <ul class="skill-list">
                     <li>C / C++</li>
                     <li>Python</li>
@@ -69,6 +72,222 @@
                     height="1795"
                     decoding="async"
                 >
+                <p class="portrait-caption">Sasha Isler <span> / </span> Computer Engineering</p>
+            </div>
+        </section>
+        <section class="projects-section" id="projects" aria-labelledby="projects-heading">
+            <div class="page-intro">
+                <p class="eyebrow">Selected work / 01—04</p>
+                <h2 class="page-title" id="projects-heading">Projects<span class="title-period">.</span></h2>
+                <p class="page-lede">A collection of work across software, embedded systems, and hardware.</p>
+            </div>
+            <div class="project-grid">
+            <details class="project-card project-disclosure">
+                <summary aria-label="View details for mini musical chairs">
+                <div class="project-thumb">
+                    <img src="Images/expo.png" alt="Mini Musical Chairs project" width="1030" height="992" loading="lazy" decoding="async">
+                </div>
+                <div class="project-card-body">
+                    <h3 class="project-card-title">Mini Musical Chairs</h3>
+                    <p>
+                        A finger-operated Arduino game built for an end-of-semester expo, combining hardware signals,
+                        playful interaction, and team-led product development.
+                    </p>
+                    <div class="project-tags">
+                        <span>Arduino</span>
+                        <span>C++</span>
+                        <span>3D Printing</span>
+                    </div>
+                </div>
+            <span class="project-toggle">View project details <span aria-hidden="true">+</span></span></summary>
+                <div class="project-expanded">
+                    <div class="project-actions"><a href="https://github.com/sashaisler/Mini-Musical-Chairs" class="button-link primary" target="_blank" rel="noreferrer">Check out the code!</a></div>
+                    <div class="project-media-card">
+                        <div class="media-frame video-frame">
+                            <video controls preload="metadata">
+                                <source src="Images/ProjectSENDDAoE.mov" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+
+                    <div class="project-details">
+                        <div class="project-detail">
+                            <h3>Tools &amp; Technologies</h3>
+                            <p>C++, Arduino, Fusion 360, 3D printing</p>
+                        </div>
+
+                        <div class="project-detail">
+                            <h3>Description</h3>
+                            <p>
+                                Mini Musical Chairs is a game I developed with a team of three other students as part of a class
+                                assignment. We were tasked with building a game using an Arduino over the course of a semester to
+                                be showcased at an end-of-semester expo. I led my team in creating our project: a finger-operated
+                                adaptation of musical chairs, designed for engaging gameplay through simple hand movements.
+                            </p>
+                            <p>
+                                Mini Musical Chairs allows for up to 6 players, uses both a speaker and an LED strip to signal
+                                the end of a round, and each round lasts for a random amount of time to add the classic element
+                                of suspense to the game.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </details>
+
+            <details class="project-card project-disclosure">
+                <summary aria-label="View details for tosend list">
+                <div class="project-thumb">
+                    <img src="Images/ToDo.png" alt="ToSend List project" width="700" height="576" loading="lazy" decoding="async">
+                </div>
+                <div class="project-card-body">
+                    <h3 class="project-card-title">ToSend List</h3>
+                    <p>
+                        A climbing-themed to-do list browser extension that turns task management into a more visual and
+                        personal experience.
+                    </p>
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>JavaScript</span>
+                        <span>Chrome Extension</span>
+                    </div>
+                </div>
+            <span class="project-toggle">View project details <span aria-hidden="true">+</span></span></summary>
+                <div class="project-expanded">
+                    <div class="project-actions"><div class="project-actions project-actions-inline">
+                                <a href="https://github.com/sashaisler/ToSend-List" class="button-link primary" target="_blank" rel="noreferrer">Check out the code!</a>
+                                <a href="https://chromewebstore.google.com/detail/tosend-list/napcdoaocdpckgahdafbmppjbfjmpckd" class="button-link secondary" target="_blank" rel="noreferrer">Check out the extension!</a>
+                            </div></div>
+                    <div class="project-media-card">
+                        <div class="media-frame image-frame">
+                            <img src="Images/ToSend.png" alt="Screenshot of the ToSend List extension" loading="eager" decoding="async">
+                        </div>
+                    </div>
+
+                    <div class="project-details">
+                        <div class="project-detail">
+                            <h3>Tools &amp; Technologies</h3>
+                            <p>HTML, JavaScript, Chrome Developer</p>
+                        </div>
+
+                        <div class="project-detail">
+                            <h3>Description</h3>
+                            <p>
+                                ToSend List is a climbing themed to do list I created using HTML and JavaScript. It is currently
+                                published on the Chrome Web Store and is available for free. Not only does it have the basic
+                                functionalities of a to do list (add, delete, and mark tasks as complete), it also allows you to
+                                grade your tasks on the bouldering scale (supports both V-Scale and Font-Scale).
+                            </p>
+                            <p><strong>My Motivation:</strong></p>
+                            <p>
+                                This project was inspired by two of my obsessions: rock climbing and to-do lists. Throughout my
+                                daily life, I am dedicated to staying organized and consistently use to-do lists, whether on paper
+                                post-its or digital apps. When I'm not at school or engaged with other responsibilities, you can
+                                find me at the nearest rock climbing gym. I have been an avid rock climber for seven years,
+                                competing at both Youth and Collegiate levels. Recognizing the potential to combine these two
+                                interests, I developed ToSend List, seamlessly merging my enthusiasm for climbing with my
+                                commitment to productivity.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </details>
+
+            <details class="project-card project-disclosure">
+                <summary aria-label="View details for fpga piano">
+                <div class="project-thumb">
+                    <img src="Images/FPGA.png" alt="FPGA Piano project" width="1032" height="1027" loading="lazy" decoding="async">
+                </div>
+                <div class="project-card-body">
+                    <h3 class="project-card-title">FPGA Piano</h3>
+                    <p>
+                        A collaborative FPGA build for digital systems lab that translated hardware logic into a working,
+                        playable piano.
+                    </p>
+                    <div class="project-tags">
+                        <span>VHDL</span>
+                        <span>Vivado</span>
+                        <span>FPGA</span>
+                    </div>
+                </div>
+            <span class="project-toggle">View project details <span aria-hidden="true">+</span></span></summary>
+                <div class="project-expanded">
+                    <div class="project-actions"><a href="https://github.com/sashaisler/fpga-piano" class="button-link primary" target="_blank" rel="noreferrer">Check out the code!</a></div>
+                    <div class="project-media-card">
+                        <div class="media-frame video-frame">
+                            <video controls preload="metadata">
+                                <source src="Images/HappyBday.mov" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+
+                    <div class="project-details">
+                        <div class="project-detail">
+                            <h3>Tools &amp; Technologies</h3>
+                            <p>VHDL, Vivado, FPGA</p>
+                        </div>
+
+                        <div class="project-detail">
+                            <h3>Description</h3>
+                            <p>
+                                For my final project in my Digital Systems Lab at Columbia, I worked with my two lab partners to
+                                create a piano using an FPGA. This project was my first experience using an FPGA and the language
+                                VHDL. Working with this new technology and developing with an unfamiliar language and IDE was very
+                                challenging, but I learned to celebrate even the smallest successes along the way had a blast with
+                                this incredible learning opportunity.
+                            </p>
+                            <p>
+                                Check out the project on GitHub (link below) where I documented my team’s progress and explain the
+                                workings of the piano.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </details>
+
+            <details class="project-card project-disclosure">
+                <summary aria-label="View details for crazy eights">
+                <div class="project-thumb">
+                    <img src="Images/Uno.png" alt="Crazy Eights project" width="567" height="480" loading="lazy" decoding="async">
+                </div>
+                <div class="project-card-body">
+                    <h3 class="project-card-title">Crazy Eights</h3>
+                    <p>
+                        A Java implementation of Uno-style gameplay with custom rules, suit differentiation, and a clean,
+                        self-contained card game system.
+                    </p>
+                    <div class="project-tags">
+                        <span>Java</span>
+                        <span>Game Logic</span>
+                        <span>OOP</span>
+                    </div>
+                </div>
+            <span class="project-toggle">View project details <span aria-hidden="true">+</span></span></summary>
+                <div class="project-expanded">
+                    <div class="project-actions"><a href="https://github.com/sashaisler/Crazy-Eights" class="button-link primary" target="_blank" rel="noreferrer">Check out the code!</a></div>
+                    <div class="project-media-card">
+                        <div class="media-frame video-frame">
+                            <video controls playsinline preload="metadata">
+                                <source src="Images/UnoVid.mp4" type="video/mp4">
+                            </video>
+                        </div>
+                    </div>
+
+                    <div class="project-details">
+                        <div class="project-detail">
+                            <h3>Tools &amp; Technologies</h3>
+                            <p>Java</p>
+                        </div>
+
+                        <div class="project-detail">
+                            <h3>Description</h3>
+                            <p>
+                                Crazy Eights is an Uno game I created in Java. It features a 52 card deck, ability to use 8's as
+                                wilds, and includes symbols to differentiate the suits.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </details>
             </div>
         </section>
     </main>
