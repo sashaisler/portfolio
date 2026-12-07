@@ -180,3 +180,8 @@ body { background-color:#f3f4ef; background-image:linear-gradient(rgba(38,61,57,
 .project-disclosure[open] > summary { height:auto; }
 .project-grid:has(.project-disclosure[open]) .project-disclosure { align-self:start; }
 .project-grid:has(.project-disclosure[open]) .project-disclosure > summary { height:auto; }
+
+@media (min-width:761px) {
+ .hero-card { grid-template-columns:minmax(0, 1fr) minmax(220px, 330px); gap:clamp(2rem, 4vw, 4rem); }
+ .hero-lede { max-width:none; }
+}
