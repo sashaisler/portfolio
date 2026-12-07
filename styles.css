@@ -186,3 +186,6 @@ body { background-color:#f3f4ef; background-image:linear-gradient(rgba(38,61,57,
 .project-tags span:not(:last-child)::after { content:'·'; margin-left:.65rem; color:var(--muted); }
 .project-disclosure > summary { transition:background-color .18s ease; }
 .project-disclosure > summary:hover { background-color:rgba(38, 61, 57, .07); }
+.project-overview { align-self:stretch; transition:background-color .18s ease; }
+.project-overview:hover { background-color:rgba(38, 61, 57, .07); }
+.project-overview .project-card-body { flex:1; }
