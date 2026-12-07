@@ -189,3 +189,4 @@ body { background-color:#f3f4ef; background-image:linear-gradient(rgba(38,61,57,
 .project-overview { align-self:stretch; transition:background-color .18s ease; }
 .project-overview:hover { background-color:rgba(38, 61, 57, .07); }
 .project-overview .project-card-body { flex:1; }
+.project-overview { padding:.75rem; }
