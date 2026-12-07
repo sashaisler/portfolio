@@ -190,3 +190,20 @@ body { background-color:#f3f4ef; background-image:linear-gradient(rgba(38,61,57,
 .project-overview:hover { background-color:rgba(38, 61, 57, .07); }
 .project-overview .project-card-body { flex:1; }
 .project-overview { padding:.75rem; }
+
+/* Compact project detail pages. */
+.project-page { padding:2rem 0 4rem; }
+.project-page .back-link { margin-bottom:2rem; }
+.project-page .project-heading-row { padding-bottom:1.5rem; }
+.project-page .project-title { font-size:clamp(2.3rem, 4vw, 3.7rem); }
+.project-page .project-media-card { width:min(100%, 480px); margin:1.5rem auto; }
+.project-page .media-frame img, .project-page .media-frame video { max-height:340px; }
+.project-page .project-details { gap:2rem; padding-top:1.5rem; }
+.project-page .project-detail p { margin-top:.65rem; line-height:1.65; font-size:.92rem; }
+.project-page .project-actions { margin-top:0; }
+@media (max-width:760px) {
+ .project-page { padding:1.5rem 0 3rem; }
+ .project-page .back-link { margin-bottom:1.5rem; }
+ .project-page .project-heading-row { gap:1rem; }
+ .project-page .project-details { gap:1.25rem; }
+}
