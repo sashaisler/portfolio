@@ -143,3 +143,16 @@ a:focus-visible, button:focus-visible { outline:3px solid var(--accent); outline
  .page-intro { padding:2.5rem 0 1.5rem; }
  .project-grid { gap:2rem; }
 }
+
+
+/* A restrained systems-inspired layer. */
+body { background-color:#f3f4ef; background-image:linear-gradient(rgba(38,61,57,.025) 1px, transparent 1px), linear-gradient(90deg, rgba(38,61,57,.025) 1px, transparent 1px); background-size:32px 32px; }
+.eyebrow, .skills-heading, .project-tags, .portrait-caption, .nav-link, .project-toggle, .project-detail h3 { font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.eyebrow::before { content:"// "; color:var(--accent); }
+.brand::before { content:">_"; color:var(--accent); margin-right:.55rem; font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:.8rem; }
+.current-role { font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size:.85rem; }
+.portrait-panel { position:relative; }
+.about-me-image { outline:1px solid rgba(38,61,57,.2); outline-offset:5px; }
+.project-thumb { border:1px solid var(--line); }
+.project-toggle { letter-spacing:.01em; }
+@media (max-width:760px) { .site-nav { background:#f3f4ef; } }
