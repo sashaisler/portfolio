@@ -32,7 +32,7 @@ a:focus-visible, button:focus-visible { outline:3px solid var(--accent); outline
 .skill-list { display:flex; flex-wrap:wrap; gap:.5rem 1.15rem; list-style:none; padding:0; margin:0; color:var(--ink); font-size:.82rem; }
 .skill-list li:not(:last-child)::after { content:' /'; color:#a6afa7; margin-left:1.15rem; }
 .portrait-panel { margin-top:.3rem; }
-.about-me-image { width:100%; aspect-ratio:4/5; object-fit:cover; object-position:center; filter:saturate(.75); }
+.about-me-image { width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; object-position:center; filter:saturate(.75); }
 .portrait-caption { display:flex; justify-content:space-between; gap:.5rem; margin:.9rem 0 0; color:var(--muted); font-size:.7rem; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
 .portrait-caption span { color:var(--accent); }
 .home-project-link { display:flex; align-items:end; justify-content:space-between; gap:2rem; border-top:1px solid var(--line); padding:2.3rem 0 5rem; }
@@ -82,7 +82,7 @@ a:focus-visible, button:focus-visible { outline:3px solid var(--accent); outline
  .hero-title { font-size:clamp(3.4rem,8vw,5rem); }
  .project-details { gap:2rem; }
 }
-@media (max-width:620px) {
+@media (max-width:760px) {
  .page-shell { width:calc(100% - 48px); }
  .hero-card { display:flex; flex-direction:column; padding:4rem 0; gap:3rem; }
  .hero-title { white-space:normal; font-size:clamp(3.7rem,13vw,5.5rem); }
